@@ -1,11 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema de Credenciamento - SIC</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Sistema de Credenciamento - SIC</h1>
+    <div class="contianiner">
+        <!-- Seção de aba de login de usuario -->
+        <h1>Sistema de Credenciamento - SIC</h1>
+        <section class="acesso-a-pagina-de-login">
+            <form id="loginForm" class="login-box"></form>
+            <h2>Entrar</h2>
+
+            <label for="Usuario">Usuario</label>
+            <input type="text" id="usuario" placeholder="Digite seu usuario" required>
+
+            <input type="password" id="senha" placeholder="Digite sua senha" required>
+            <label for="Senha">Senha</label>
+
+            <button type="submit">Entrar</button>
+            <p id="mensagem"></p>
+        </section>
+    </div>
+
+    <script src="./script.js"></script>
 </body>
+
 </html>
